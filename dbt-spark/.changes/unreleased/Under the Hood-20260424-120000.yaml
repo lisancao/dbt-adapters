@@ -1,0 +1,6 @@
+kind: Under the Hood
+body: Bump dagger integration-test Spark container to 4.0.0 on Java 17; align docker-compose Dockerfile JDK to 17; update Hudi bundle to hudi-spark4.0-bundle_2.13:1.1.1
+time: 2026-04-24T12:00:00.000000-07:00
+custom:
+    Author: lisancao
+    Issue: "1496"
